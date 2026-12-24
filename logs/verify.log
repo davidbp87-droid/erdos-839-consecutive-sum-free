@@ -1,0 +1,5 @@
+witnesses valid for all N=71..97, sizes match f
+negative control PASS
+brute force f(1..20) matches July 2026 table
+independent Python DFS f(1..35) matches July 2026 table
+ALL CHECKS PASS
