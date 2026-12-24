@@ -1,6 +1,7 @@
 # Submission — Erdős Problem #839 (PARTIAL, finite)
 
 **Author:** David Balsa <davidbp87@gmail.com>
+**Repository:** https://github.com/davidbp87-droid/erdos-839-consecutive-sum-free
 **Publication consent:** yes.
 
 **Disclosure:** This work was prepared with AI assistance
