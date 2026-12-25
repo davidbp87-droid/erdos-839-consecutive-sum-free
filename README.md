@@ -21,9 +21,11 @@ f(N) through N=70 (f(70)=42).
 **Theorem (exact exhaustive computation).** For 71 ≤ N ≤ 97:
 
   N:    71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97
-  f(N): 42 42 42 43 43 44 45 45 46 46 47 48 48 49 49 50 51 51 52 52 53 54 54 54 55 56
+  f(N): 42 42 42 43 43 44 45 45 46 46 47 48 48 49 49 50 50 51 51 52 52 53 54 54 54 55 56
 
-In particular f(97) = 56. Witnesses at every increment point are in
+In particular f(86) = f(87) = 50 and f(97) = 56. (Correction,
+2026-12-25: the table above previously omitted one of the two 50s,
+shifting the later entries; the JSON data were correct.) Witnesses at every increment point are in
 `f839_71_97.json` (a witness for non-increment N is the previous
 increment witness). The run was stopped after N=97 (decision times
 growing, 285 s at N=97); no values beyond 97 are claimed.
